@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "NewTabKiller",
+    "version": "1.0",
+    "description": "Disables the creation of new tabs!",
+    "action": {
+      "default_popup": "popup.html",
+      "default_icon": "/images/selfie.png"
+    },
+    "permissions": ["storage", "tabs"],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "host_permissions": ["<all_urls>"]
+  }
